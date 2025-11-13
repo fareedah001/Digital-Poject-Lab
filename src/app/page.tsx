@@ -58,21 +58,48 @@ export default function Home() {
           </Flex>
         </Paper>
         <Paper radius={10} withBorder p={10} ml={30} h={109} w={280}>
+          {/* <ThemeIcon radius="xl" size="xl" color="rgba(54, 63, 245, 6)"> */}
           <IconUsers
             style={{
+              marginTop: 15,
               float: "left",
-              // fontSize: "200px",
-              // marginBottom: "200px",
-              // width: "55",
-              // height: "45",
-              // fontWeight: "bold",
+              width: "30%",
+              height: "70%",
             }}
-          />{" "}
+          />
+          {/* </ThemeIcon> */}
+          <Text fw={500} style={{ marginTop: 15 }}>
+            New Client
+          </Text>
+          <Text fw={700} style={{ fontSize: "20px" }}>
+            $350.40
+          </Text>
+          <IconEaseOut
+            style={{
+              color: "teal",
+              float: "right",
+              paddingRight: "3%",
+            }}
+          />
+        </Paper>
+        {/* <Paper radius={10} withBorder p={10} ml={30} h={109} w={280}>
+          <ThemeIcon radius="xl" size="xl" color="teal" my={15}>
+            <IconUsers
+              style={{
+                float: "left",
+                width: "70%",
+                height: "70%",
+              }}
+            />
+          </ThemeIcon>{" "}
           <Flex
             align="center"
-            w={50}
-            h={50}
-            style={{ border: "1px solid #000" }}
+            w={120}
+            direction="column"
+            h={70}
+            mx={50}
+            my={10}
+            // style={{ border: "1px solid #000" }}
           >
             <Text fw={500}>New Client</Text>
             <Text fw={900} style={{ fontSize: "30px" }}>
@@ -82,30 +109,26 @@ export default function Home() {
           <Flex>
             <IconEaseOut
               style={{
-                // float: "right",
-                // fontSize: "200px",
-                // marginBottom: "200px",
-                // width: "55",
-                // height: "45",
-                // fontWeight: "bold",
                 color: "teal",
+                // float: "right",
+                paddingRight: "3%",
               }}
             />
           </Flex>
-        </Paper>
+        </Paper> */}
         <Paper radius={10} withBorder p={10} ml={30} h={109} w={280}>
           <IconCoinFilled
             style={{
+              marginTop: 15,
               float: "left",
-              fontSize: "200px",
-              marginBottom: "200px",
-              width: "55",
-              height: "45",
-              fontWeight: "bold",
+              width: "30%",
+              height: "70%",
             }}
           />
-          <Text fw={500}>Earnings</Text>
-          <Text fw={900} style={{ fontSize: "30px" }}>
+          <Text fw={500} style={{ marginTop: 15 }}>
+            Earnings
+          </Text>
+          <Text fw={700} style={{ fontSize: "20px" }}>
             $350.40
           </Text>
         </Paper>
@@ -114,14 +137,20 @@ export default function Home() {
           withBorder
           h={109}
           w={280}
-          p={10}
+          px={15}
+          py={15}
           ml={30}
           bg={"teal"}
         >
-          <Text fw={500}>Activity</Text>
+          <Text fw={500} c={"#fff"}>
+            Activity
+          </Text>
 
           <Flex justify="space-between">
-            <Text fw={900} style={{ paddingRight: "3%", fontSize: "30px" }}>
+            <Text
+              fw={600}
+              style={{ paddingRight: "3%", fontSize: "30px", color: "#fff" }}
+            >
               $540.50
             </Text>
 
